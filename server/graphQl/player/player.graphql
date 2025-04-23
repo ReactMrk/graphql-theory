@@ -1,0 +1,22 @@
+input InputPlayer {
+  firstName: String
+  lastName: String
+  position: String
+  club: String
+}
+
+type Player {
+  firstName: String
+  lastName: String
+  knownAs: String
+  position: String
+  club: String
+}
+
+type Query {
+  getPlayers: [Player]
+}
+
+type Mutation {
+  addPlayer(player: InputPlayer): [Player]
+}

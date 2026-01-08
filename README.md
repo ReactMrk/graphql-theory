@@ -6,6 +6,6 @@ Use proper node version: **nvm use**
 
 Install dependencies: **npm install**
 
-Run FE app: **npm run dev**
-
 Run back app (API and graphQL): **npm run server**
+
+Run FE app: **npm run dev**

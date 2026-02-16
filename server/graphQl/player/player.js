@@ -9,7 +9,10 @@ const typeDefs = buildSchema(
 
 const resolvers = {
   Query: {
-    getPlayers: () => players
+    getPlayers: () => players,
+    getPlayerByName: async (_, args) => {
+      return players.find(player => player.firstName === args.firstName);
+    }
   },
   Mutation: {
     addPlayer: (_, { player } ) => {

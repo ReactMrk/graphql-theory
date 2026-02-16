@@ -1,4 +1,4 @@
-import { GET_PLAYERS, ADD_PLAYER } from './playerGraphql';
+import { GET_PLAYERS, ADD_PLAYER , GET_PLAYER_BY_NAME} from './playerGraphql';
 import { useFetch } from './useFetch';
 
-export { GET_PLAYERS, ADD_PLAYER, useFetch };
+export { GET_PLAYERS, ADD_PLAYER, GET_PLAYER_BY_NAME, useFetch };

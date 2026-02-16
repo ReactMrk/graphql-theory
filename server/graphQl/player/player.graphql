@@ -14,7 +14,8 @@ type Player {
 }
 
 type Query {
-  getPlayers: [Player]
+  getPlayers: [Player],
+  getPlayerByName(firstName: String): Player
 }
 
 type Mutation {

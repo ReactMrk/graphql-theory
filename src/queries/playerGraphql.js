@@ -19,6 +19,15 @@ const GET_PLAYERS = gql`
   ${playerFragment}
 `;
 
+const GET_PLAYER_BY_NAME = gql`
+    query Query($firstName: String!) {
+        getPlayerByName(firstName: $firstName) {
+            ...playerFields
+        }
+    }
+    ${playerFragment}
+`;
+
 const ADD_PLAYER = gql`
   mutation Mutation($player: InputPlayer) {
     addPlayer(player: $player) {
@@ -28,4 +37,4 @@ const ADD_PLAYER = gql`
   ${playerFragment}
 `;
 
-export { GET_PLAYERS, ADD_PLAYER }
+export { GET_PLAYERS, ADD_PLAYER, GET_PLAYER_BY_NAME }
